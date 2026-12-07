@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fpm-thesis",
+  "version": "1.0.0",
+  "description": "Написання та перевірка бакалаврської роботи кафедри прикладної математики КПІ.",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Диплом ФПМ КПІ",
+        "shortDescription": "Перевірка оформлення та допомога з LaTeX-шаблоном ФПМ"
+      }
+    }
+  }
+}
