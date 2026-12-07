@@ -1,0 +1,52 @@
+% !TeX program = xelatex
+\documentclass{kpi-thesis}
+\usepackage{tabularx}
+\input{meta}
+\geometry{includehead,headsep=0pt,left=25mm,right=10mm,top=20mm,bottom=20mm}
+\linespread{1.5}
+\titleformat{\section}{\centering\normalfont\MakeUppercase}{\thesection}{0.5em}{}
+\titleformat{\subsection}{\normalfont}{\thesubsection}{0.5em}{}
+\titleformat{\subsubsection}{\normalfont}{\thesubsubsection}{0.5em}{}
+\makeatletter
+\renewcommand{\@biblabel}[1]{#1.}
+\makeatother
+\begin{document}
+\pagenumbering{arabic}
+\pagestyle{empty}
+\input{title}
+\input{assignment}
+\section*{Анотація}
+Обсяг основного тексту зі списком використаних джерел становить \pageref{bodyLastPage}~с.
+
+[Мета, методи, результати роботи. Кількість рисунків, таблиць, джерел і додатків.]
+
+Ключові слова: [терміни].
+\section*{Abstract}
+The thesis comprises \pageref{bodyLastPage} pages including references.
+
+[Aim, methods and results.]
+
+Keywords: [terms].
+\clearpage
+\pagestyle{fancy}
+\tableofcontents
+\structural{Перелік скорочень, умовних позначень, термінів}
+[Позначення та їх тлумачення.]
+\structural{Вступ}
+[Актуальність, мета та завдання.]
+\section{Постановка задачі}
+[Вихідні дані та критерії оцінювання.]
+\subsection{Метод дослідження}
+[Опишіть метод та наведіть посилання на джерело~\cite{source}.]
+\section{Результати дослідження}
+[Результати та їх інтерпретація.]
+\structural{Висновки}
+[Висновки за завданнями роботи.]
+\begin{thebibliography}{1}
+\bibitem{source} [Бібліографічний опис використаного джерела.]
+\end{thebibliography}
+\label{bodyLastPage}
+\appendices
+\appendix{Допоміжні матеріали}
+[Матеріал додатка.]
+\end{document}

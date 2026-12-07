@@ -1,5 +1,16 @@
 # kpi-thesis
 
+## Бакалаврська робота ФПМ КПІ
+
+У цьому форку [шаблон кафедри прикладної математики](templates/fpm-bachelor/main.tex) відповідає структурі локального зразка для спеціальності 113. Заповніть реквізити в `meta.tex`, завдання й календарний план в `assignment.tex`, а текст роботи в `main.tex`. Із кореня клону виконайте:
+
+```sh
+cd templates/fpm-bachelor
+latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex
+```
+
+Результат — `build/main.pdf`. Локальний файл конфігурації збірки підключає клас із каталогу `tex` форку. Потрібні XeLaTeX, latexmk із Perl і Times New Roman. Для роботи з Codex відкрийте корінь клону й попросіть, наприклад, «перевір оформлення моєї бакалаврської роботи ФПМ». [Інструкції для Codex](AGENTS.md) описують перевірку саме цього шаблону. Нижче наведено документацію вихідного проєкту ФІОТ.
+
 [![CTAN](https://img.shields.io/ctan/v/kpi-thesis)](https://ctan.org/pkg/kpi-thesis)
 [![Open in Overleaf](https://img.shields.io/badge/Open%20in-Overleaf-47A141?logo=overleaf&logoColor=white)](https://www.overleaf.com/docs?snip_uri=https://github.com/sokolovgit/kpi-thesis/releases/latest/download/kpi-thesis-coursework-overleaf.zip&engine=lualatex)
 
